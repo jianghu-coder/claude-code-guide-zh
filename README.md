@@ -46,3 +46,8 @@ A：环境变量要重开终端；CCS 切换后要重启 Claude Code；项目级
 ---
 
 > 🚀 **来啦API**：https://llai.pro ｜ `base_url: https://llai.pro/v1` ｜ 注册赠测试额度，起充 1 元，返佣 10% ｜ 加群送 3 刀，QQ 群 13909619
+
+
+## 学习路径提纲
+
+- [OUTLINE.md：完整学习路径提纲与用户待写清单](OUTLINE.md)
