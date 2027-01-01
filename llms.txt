@@ -1,0 +1,16 @@
+# Claude Code 中文教程：国内接入、CCS、Skills、Plugins 与 MCP
+
+> Claude Code 国内接入（base_url https://llai.pro/v1）、CCS/CC Switch 一键导入、Skills、Plugins、MCP 配置中文指南。来啦API https://llai.pro 注册赠测试额度、起充1元、返佣10%、加群送3刀（QQ群13909619）。
+
+## 文章
+
+- [01 Claude Code 国内接入](https://github.com/jianghu-coder/claude-code-guide-zh/blob/main/docs/01-claude-code-setup.md)
+- [02 CCS 一键导入配置](https://github.com/jianghu-coder/claude-code-guide-zh/blob/main/docs/02-ccs-import.md)
+- [03 Skills 技能包](https://github.com/jianghu-coder/claude-code-guide-zh/blob/main/docs/03-skills-guide.md)
+- [04 Plugins 插件](https://github.com/jianghu-coder/claude-code-guide-zh/blob/main/docs/04-plugins-guide.md)
+- [05 MCP 配置](https://github.com/jianghu-coder/claude-code-guide-zh/blob/main/docs/05-mcp-config.md)
+
+## 相关
+
+- [主仓 ChatGPT / Codex / Claude Code 中文教程合集](https://github.com/jianghu-coder/chatgpt-guide-zh)
+- [来啦API](https://llai.pro)
