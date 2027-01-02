@@ -1,6 +1,6 @@
 # claude-code-guide-zh 学习路径提纲（OUTLINE）
 
-> 与主仓 [chatgpt-guide-zh](https://github.com/jianghu-coder/chatgpt-guide-zh/blob/main/OUTLINE.md) 03/08/09/10 专题对应：主仓讲总览，本仓深挖 Claude Code 单意图长尾，标题不重复。模型 `gpt-6.3-astra`，地址 `llai.pro/v1`。状态：✅已发布｜🔄待迁移-源编号（sub2_doc）｜✍️待新写｜📸待实操截图。共 **38 篇**：✅5｜🔄13｜✍️8｜📸12。
+> 与主仓 [chatgpt-guide-zh](https://github.com/jianghu-coder/chatgpt-guide-zh/blob/main/OUTLINE.md) 03/08/09/10 专题对应：主仓讲总览，本仓深挖 Claude Code 单意图长尾，标题不重复。模型 `gpt-6.3-astra`，地址 `llai.pro/v1`。状态：✅已发布｜🔄待迁移-源编号（sub2_doc）｜✍️待新写｜📸待实操截图。共 **38 篇**：✅7｜🔄11｜✍️8｜📸12。
 
 ## A 入门与配置（11篇）
 |序号|长尾标题|状态|一句话提纲＋待补|
@@ -11,8 +11,8 @@
 |A4|Claude Code Skills 配置入门：装第一个技能|✅已发布|已发布|
 |A5|Claude Code MCP 配置入门：接第一个 MCP 服务|✅已发布|已发布|
 |A6|[Claude Code 安装全流程深挖：环境与依赖避坑](a-basics/a6-claude-code.md)|🔄待迁移-csdn23|深挖版；待补：安装截图|
-|A7|[CLAUDE.md 模板库：不同项目类型三套模板](a-basics/a7-claude-md.md)|🔄待迁移-csdn24|模板迁移；待补：示例文件|
-|A8|[Claude Code 命令速查：斜杠命令与快捷键大全](a-basics/a8-claude-code.md)|🔄待迁移-csdn25|速查表；待补：/help 截图|
+|A7|[CLAUDE.md 模板库：不同项目类型三套模板](a-basics/a7-claude-md.md)|✅已发布|模板迁移；待补：示例文件|
+|A8|[Claude Code 命令速查：斜杠命令与快捷键大全](a-basics/a8-claude-code.md)|✅已发布|速查表；待补：/help 截图|
 |A9|[CC Switch 接入 llai.pro/v1 实操（截图版）](a-basics/a9-cc-switch-llai-pro-v1.md)|📸待实操截图-接入03|待补：导入/切换截图|
 |A10|[Claude Code 接入 llai.pro/v1 实操（截图版）](a-basics/a10-claude-code-llai-pro-v1.md)|📸待实操截图-接入49|待补：配置/验证截图|
 |A11|[Claude Code 权限模式：自动批准与安全边界](a-basics/a11-claude-code.md)|✍️待新写|权限分级；待补：弹窗截图|
