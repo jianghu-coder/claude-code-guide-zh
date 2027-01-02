@@ -11,6 +11,8 @@
 | 扩展 | [03 Skills 技能包](docs/03-skills-guide.md) | 让 Claude 按你的流程干活 |
 | 扩展 | [04 Plugins 插件](docs/04-plugins-guide.md) | 一次装一整套能力 |
 | 扩展 | [05 MCP 配置](docs/05-mcp-config.md) | 接数据库、浏览器、外部工具 |
+| 入门 | [A7 CLAUDE.md 模板库：不同项目类型三套模板](a-basics/a7-claude-md.md) | 前端/后端/脚本三套可复制 ✅已发布 |
+| 入门 | [A8 Claude Code 命令速查：斜杠命令与快捷键大全](a-basics/a8-claude-code.md) | 常用命令一次查清 ✅已发布 |
 
 ## 快速开始（30 秒版）
 
